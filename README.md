@@ -2,6 +2,9 @@
 
 An end-to-end analytics project on the [Olist Brazilian E-Commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce): raw CSVs → cleaned data (Python) → relational database (SQLite) → business analysis (SQL) → insights and recommendations.
 
+<img width="1344" height="756" alt="1b5d3523-1f95-452c-84c5-47cbbf2c185c" src="https://github.com/user-attachments/assets/444c9a29-ba3d-4e79-9dab-e168bcc0873f" />
+
+
 ## Business Questions
 
 - How much revenue does the business generate, and how has it trended?
