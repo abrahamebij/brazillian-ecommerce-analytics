@@ -1,0 +1,124 @@
+
+== 01_kpis
+ delivered_orders  unique_customers  total_revenue  avg_order_value
+            96478             93358    15422461.77           159.86
+
+== 02_monthly_revenue_growth
+  month  orders    revenue  mom_growth_pct
+2017-01     750  127545.67             NaN
+2017-02    1653  271298.65           112.7
+2017-03    2546  414369.39            52.7
+2017-04    2303  390952.18            -5.7
+2017-05    3546  567066.73            45.0
+2017-06    3135  490225.60           -13.6
+2017-07    3872  566403.93            15.5
+2017-08    4193  646000.61            14.1
+2017-09    4150  701169.99             8.5
+2017-10    4478  751140.27             7.1
+2017-11    7289 1153528.05            53.6
+2017-12    5513  843199.17           -26.9
+
+== 03_top_categories
+             category  orders    revenue  pct_of_revenue
+        health_beauty    8647 1233131.72            9.33
+        watches_gifts    5495 1166176.98            8.82
+       bed_bath_table    9272 1023434.76            7.74
+       sports_leisure    7530  954852.55            7.22
+computers_accessories    6530  888724.61            6.72
+      furniture_decor    6307  711927.69            5.38
+           housewares    5743  615628.69            4.66
+           cool_stuff    3559  610204.10            4.62
+                 auto    3810  578966.65            4.38
+                 toys    3804  471286.48            3.56
+         garden_tools    3448  470495.28            3.56
+                 baby    2809  400421.84            3.03
+
+== 04_revenue_by_state
+customer_state  orders    revenue  avg_order_value  pct_of_revenue
+            SP   40501 5770266.19           142.48           37.41
+            RJ   12350 2055690.45           166.45           13.33
+            MG   11354 1819277.61           160.23           11.80
+            RS    5345  861802.40           161.24            5.59
+            PR    4923  781919.55           158.83            5.07
+            SC    3546  595208.40           167.85            3.86
+            BA    3256  591270.60           181.59            3.83
+            DF    2080  346146.17           166.42            2.24
+            GO    1957  334294.22           170.82            2.17
+            ES    1995  317682.65           159.24            2.06
+            PE    1593  309074.59           194.02            2.00
+            CE    1279  266463.97           208.34            1.73
+
+== 05_top_cities
+ customer_city customer_state  orders    revenue
+     sao paulo             SP   15045 2108162.22
+rio de janeiro             RJ    6601 1111872.32
+belo horizonte             MG    2697  406050.87
+      brasilia             DF    2071  345221.87
+      curitiba             PR    1489  238582.26
+  porto alegre             RS    1342  214861.83
+      campinas             SP    1406  209028.97
+      salvador             BA    1188  207790.89
+     guarulhos             SP    1144  157750.04
+       niteroi             RJ     825  135458.19
+
+== 06_repeat_customers
+ customers  repeat_customers  repeat_rate_pct
+     93358              2801              3.0
+
+== 07_top_sellers
+                       seller_id seller_state  orders   revenue  avg_review_score
+4869f7a5dfa277a7dca6462dcf3b52b2           SP    1124 226987.93              4.14
+53243585a1d6dc2643021fd1853d8905           BA     348 217940.44              4.13
+4a3ca9315b744ce9f8e9374361493884           SP    1772 196882.12              3.83
+fa1c13f2614d7b5c4749cbc52fecda94           SP     578 190917.14              4.37
+7c67e1448b00f6e969d365cea6b010ab           SP     973 186570.05              3.35
+7e93a43ef30c4f03f38b393420bc753a           SP     319 165981.49              4.36
+da8622b14eb17ae2831f4ac5b9dab84a           SP    1311 159816.87              4.07
+7a67c85e85bb2ce8582c35f2203ad736           SP    1145 139658.69              4.27
+1025f0e2d44d7041d6cf58b6550e0bfa           SP     910 138208.56              3.87
+955fee9216a65b617aa5c0531780ce60           SP    1261 131836.71              4.09
+
+== 08_delivery_by_state
+customer_state  orders  avg_delivery_days  late_rate_pct
+            AL     397               24.5          23.93
+            MA     717               21.6          19.67
+            PI     476               19.5          15.97
+            CE    1279               21.3          15.32
+            SE     335               21.5          15.22
+            BA    3256               19.3          14.04
+            RJ   12350               15.3          13.47
+            TO     274               17.7          12.77
+            PA     946               23.8          12.37
+            ES    1995               15.8          12.23
+            RR      41               29.4          12.20
+            MS     701               15.6          11.55
+
+== 09_late_rate_by_month
+  month  orders  late_rate_pct
+2016-09       1         100.00
+2016-10     265           1.13
+2016-12       1           0.00
+2017-01     750           3.07
+2017-02    1653           3.21
+2017-03    2546           5.58
+2017-04    2303           7.86
+2017-05    3545           3.61
+2017-06    3135           3.86
+2017-07    3872           3.43
+2017-08    4193           3.32
+2017-09    4150           5.20
+
+== 10_review_vs_delivery
+    delivery_bucket  orders  avg_review_score
+1. On time or early   88163              4.29
+   2. 1-3 days late    2636              3.77
+   3. 4-7 days late    1773              2.32
+    4. 8+ days late    3252              1.73
+
+== 11_payment_methods
+payment_type  orders  total_value  pct_of_value
+ credit_card   76505  12542084.19         78.34
+      boleto   19784   2869361.27         17.92
+     voucher    3866    379436.87          2.37
+  debit_card    1528    217989.79          1.36
+ not_defined       3         0.00          0.00

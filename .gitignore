@@ -1,0 +1,14 @@
+# Data (reproducible from Kaggle; see README)
+data/raw/*
+data/processed/*
+data/*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets / OS
+.env
+.DS_Store
